@@ -1,0 +1,154 @@
+{
+  "hinweis": "breite = Länge entlang der Vorderseite, tiefe = von vorne nach hinten (Rückseite an die Wand). Maße in cm. darstellung steuert nur die Zeichnung.",
+  "kategorien": {
+    "kueche_stauraum":  { "name": "Küche und Stauraum",  "fuellung": "#d6ecd5", "linie": "#3d8a49" },
+    "sitzen_liegen":    { "name": "Sitzen und Liegen",   "fuellung": "#e6dcf5", "linie": "#6a4ca3" },
+    "tische":           { "name": "Tische",              "fuellung": "#efe4d2", "linie": "#94703c" },
+    "geraete_sanitaer": { "name": "Geräte und Sanitär",  "fuellung": "#e5e7ea", "linie": "#66707a" },
+    "kinder":           { "name": "Kindersachen",        "fuellung": "#fde3c9", "linie": "#d4721a" },
+    "pflanzen":         { "name": "Pflanzen",            "fuellung": "#e1f4c8", "linie": "#5fa035" },
+    "textil":           { "name": "Teppiche und Matten", "fuellung": "#f4eee5", "linie": "#b3a183" },
+    "zonen":            { "name": "Zonen und Laufwege",  "fuellung": "none",    "linie": "#4a78a8" }
+  },
+  "typen": {
+    "sofa": { "name": "Sofa", "kategorie": "sitzen_liegen", "darstellung": "sofa", "annahme": true,
+      "presets": [
+        { "id": "2er", "name": "2-Sitzer", "breite": 160, "tiefe": 90, "hoehe": 85 },
+        { "id": "3er", "name": "3-Sitzer", "breite": 220, "tiefe": 95, "hoehe": 85 },
+        { "id": "eck", "name": "Ecksofa", "breite": 250, "tiefe": 170, "hoehe": 85, "form": "L", "sitztiefe": 90 }
+      ] },
+    "sessel": { "name": "Sessel", "kategorie": "sitzen_liegen", "darstellung": "sessel", "annahme": true,
+      "presets": [
+        { "id": "klein", "name": "klein", "breite": 70, "tiefe": 75 },
+        { "id": "mittel", "name": "mittel", "breite": 80, "tiefe": 85 },
+        { "id": "gross", "name": "groß", "breite": 90, "tiefe": 95 }
+      ] },
+    "lesesessel": { "name": "Lesesessel", "kategorie": "sitzen_liegen", "darstellung": "sessel",
+      "presets": [ { "id": "85", "name": "85 × 85", "breite": 85, "tiefe": 85 } ] },
+    "sofatisch": { "name": "Sofatisch", "kategorie": "tische", "darstellung": "tisch", "annahme": true,
+      "presets": [
+        { "id": "rechteckig", "name": "rechteckig 100 × 60", "breite": 100, "tiefe": 60 },
+        { "id": "rund", "name": "rund Ø 80", "breite": 80, "tiefe": 80, "form": "kreis" }
+      ] },
+    "teppich": { "name": "Teppich", "kategorie": "textil", "darstellung": "teppich", "flach": true,
+      "presets": [
+        { "id": "200x300", "name": "200 × 300", "breite": 200, "tiefe": 300 },
+        { "id": "160x230", "name": "160 × 230", "breite": 160, "tiefe": 230 }
+      ] },
+    "spielteppich": { "name": "Spielteppich", "kategorie": "kinder", "darstellung": "teppich", "flach": true,
+      "presets": [ { "id": "190x140", "name": "190 × 140", "breite": 190, "tiefe": 140 } ] },
+    "werktisch": { "name": "Werktisch", "kategorie": "tische", "darstellung": "tisch", "tisch": true, "annahme": true,
+      "presets": [
+        { "id": "220x90", "name": "220 × 90, Esshöhe 76", "breite": 220, "tiefe": 90, "hoehe": 76 },
+        { "id": "200x90", "name": "200 × 90, Esshöhe 76", "breite": 200, "tiefe": 90, "hoehe": 76 }
+      ] },
+    "werkbank": { "name": "Werkbank", "kategorie": "tische", "darstellung": "tisch", "tisch": true, "annahme": true,
+      "presets": [
+        { "id": "220x80", "name": "220 × 80, Thekenhöhe 90", "breite": 220, "tiefe": 80, "hoehe": 90 },
+        { "id": "200x80", "name": "200 × 80, Thekenhöhe 90", "breite": 200, "tiefe": 80, "hoehe": 90 }
+      ] },
+    "stuhl": { "name": "Stuhl", "kategorie": "sitzen_liegen", "darstellung": "stuhl", "unterschiebbar": true, "freiraum": 30,
+      "presets": [ { "id": "45x50", "name": "45 × 50", "breite": 45, "tiefe": 50 } ] },
+    "hocker": { "name": "Hocker", "kategorie": "sitzen_liegen", "darstellung": "kreis", "unterschiebbar": true,
+      "presets": [ { "id": "38", "name": "Ø 38, Sitzhöhe 65", "breite": 38, "tiefe": 38, "hoehe": 65, "form": "kreis" } ] },
+    "bank": { "name": "Bank", "kategorie": "sitzen_liegen", "darstellung": "bank", "unterschiebbar": true,
+      "presets": [
+        { "id": "160x40", "name": "160 × 40", "breite": 160, "tiefe": 40 },
+        { "id": "120x40", "name": "120 × 40", "breite": 120, "tiefe": 40 }
+      ] },
+    "kuechenblock": { "name": "Küchenblock", "kategorie": "kueche_stauraum", "darstellung": "kueche", "laengeFrei": true, "freiraum": 100,
+      "presets": [
+        { "id": "zeile", "name": "Zeile, Tiefe 60", "breite": 380, "tiefe": 60, "hoehe": 90 },
+        { "id": "l-schenkel", "name": "L-Schenkel, Tiefe 60", "breite": 193, "tiefe": 60, "hoehe": 90 }
+      ] },
+    "bett": { "name": "Bett", "kategorie": "sitzen_liegen", "darstellung": "bett",
+      "presets": [
+        { "id": "180x200", "name": "180 × 200", "breite": 180, "tiefe": 200 },
+        { "id": "160x200", "name": "160 × 200", "breite": 160, "tiefe": 200 },
+        { "id": "90x200", "name": "90 × 200", "breite": 90, "tiefe": 200 },
+        { "id": "70x160", "name": "70 × 160", "breite": 70, "tiefe": 160 }
+      ] },
+    "etagenbett": { "name": "Etagenbett", "kategorie": "kinder", "darstellung": "etagenbett",
+      "presets": [ { "id": "100x210", "name": "100 × 210", "breite": 100, "tiefe": 210 } ] },
+    "daybed": { "name": "Daybed", "kategorie": "sitzen_liegen", "darstellung": "daybed",
+      "presets": [
+        { "id": "zu", "name": "zu, 95 × 205", "breite": 205, "tiefe": 95 },
+        { "id": "aus", "name": "ausgezogen, 175 × 205", "breite": 205, "tiefe": 175 }
+      ] },
+    "nachtkaestchen": { "name": "Nachtkästchen", "kategorie": "kueche_stauraum", "darstellung": "kasten",
+      "presets": [ { "id": "45x40", "name": "45 × 40", "breite": 45, "tiefe": 40 } ] },
+    "kommode": { "name": "Kommode", "kategorie": "kueche_stauraum", "darstellung": "kasten", "wandabstand": true, "freiraum": 60,
+      "presets": [ { "id": "160x45", "name": "160 × 45", "breite": 160, "tiefe": 45 } ] },
+    "schreibtisch": { "name": "Schreibtisch", "kategorie": "tische", "darstellung": "tisch", "tisch": true,
+      "presets": [
+        { "id": "160x70", "name": "160 × 70", "breite": 160, "tiefe": 70 },
+        { "id": "150x70", "name": "150 × 70", "breite": 150, "tiefe": 70 },
+        { "id": "200x60", "name": "200 × 60", "breite": 200, "tiefe": 60 }
+      ] },
+    "buerostuhl": { "name": "Bürostuhl", "kategorie": "sitzen_liegen", "darstellung": "buerostuhl", "unterschiebbar": true,
+      "presets": [ { "id": "60", "name": "Ø 60", "breite": 60, "tiefe": 60, "form": "kreis" } ] },
+    "regal": { "name": "Regal", "kategorie": "kueche_stauraum", "darstellung": "regal", "laengeFrei": true, "wandabstand": true,
+      "presets": [
+        { "id": "t30", "name": "Tiefe 30", "breite": 100, "tiefe": 30 },
+        { "id": "t35", "name": "Tiefe 35", "breite": 100, "tiefe": 35 },
+        { "id": "t40", "name": "Tiefe 40", "breite": 100, "tiefe": 40 },
+        { "id": "t50", "name": "Tiefe 50", "breite": 100, "tiefe": 50 }
+      ] },
+    "regal-kinder": { "name": "Niedriges Regal", "kategorie": "kinder", "darstellung": "regal", "laengeFrei": true, "wandabstand": true,
+      "presets": [ { "id": "t30", "name": "Tiefe 30, niedrig", "breite": 120, "tiefe": 30, "hoehe": 80 } ] },
+    "kleiderschrank": { "name": "Kleiderschrank", "kategorie": "kueche_stauraum", "darstellung": "schrank", "laengeFrei": true, "wandabstand": true, "freiraum": 70,
+      "presets": [ { "id": "t60", "name": "Tiefe 60", "breite": 180, "tiefe": 60, "hoehe": 220 } ] },
+    "schrankmodul": { "name": "Schrankraum-Modul", "kategorie": "kueche_stauraum", "darstellung": "schrank", "laengeFrei": true, "wandabstand": true,
+      "presets": [
+        { "id": "haengen", "name": "Hängen, Tiefe 55", "breite": 80, "tiefe": 55 },
+        { "id": "laden", "name": "Laden und Fächer, Tiefe 40", "breite": 85.75, "tiefe": 40 },
+        { "id": "flach", "name": "Schuhe und Wäsche, Tiefe 30", "breite": 75.5, "tiefe": 30 }
+      ] },
+    "garderobe": { "name": "Garderobe", "kategorie": "kueche_stauraum", "darstellung": "schrank", "laengeFrei": true, "wandabstand": true,
+      "presets": [ { "id": "t40", "name": "Tiefe 40", "breite": 90, "tiefe": 40 } ] },
+    "garderobe-kinder": { "name": "Kindergarderobe", "kategorie": "kinder", "darstellung": "bank", "laengeFrei": true,
+      "presets": [ { "id": "t40", "name": "Bank + Haken 100–110 hoch, Tiefe 40", "breite": 87.5, "tiefe": 40 } ] },
+    "spiegel": { "name": "Spiegel und Bilderleiste", "kategorie": "geraete_sanitaer", "darstellung": "kasten", "laengeFrei": true,
+      "presets": [ { "id": "t10", "name": "Tiefe 10", "breite": 135, "tiefe": 10 } ] },
+    "infopunkt": { "name": "Familien-Infopunkt", "kategorie": "kinder", "darstellung": "kasten", "laengeFrei": true,
+      "presets": [ { "id": "t20", "name": "Tiefe 20", "breite": 132, "tiefe": 20 } ] },
+    "matte": { "name": "Schmutzfangmatte", "kategorie": "textil", "darstellung": "teppich", "flach": true,
+      "presets": [ { "id": "90x60", "name": "90 × 60", "breite": 90, "tiefe": 60 } ] },
+    "muellturm": { "name": "Müllturm (3 Kübel)", "kategorie": "geraete_sanitaer", "darstellung": "kasten",
+      "presets": [ { "id": "quer", "name": "quer, 55 × 41", "breite": 55, "tiefe": 41 } ] },
+    "lochwand": { "name": "Lochwand", "kategorie": "kueche_stauraum", "darstellung": "regal", "laengeFrei": true,
+      "presets": [ { "id": "t25", "name": "Tiefe 25", "breite": 120.5, "tiefe": 25 } ] },
+    "haken": { "name": "Haken (flach)", "kategorie": "geraete_sanitaer", "darstellung": "kasten", "laengeFrei": true,
+      "presets": [ { "id": "t5", "name": "Tiefe 5", "breite": 40, "tiefe": 5 } ] },
+    "waeschesammler": { "name": "Wäschesammler", "kategorie": "geraete_sanitaer", "darstellung": "kasten",
+      "presets": [ { "id": "60x40", "name": "60 × 40", "breite": 60, "tiefe": 40 } ] },
+    "faltablage": { "name": "Faltablage (max. 110 hoch)", "kategorie": "kueche_stauraum", "darstellung": "kasten",
+      "presets": [ { "id": "60x35", "name": "60 × 35", "breite": 60, "tiefe": 35, "hoehe": 110 } ] },
+    "waeschelift": { "name": "Wäschelift (Decke)", "kategorie": "geraete_sanitaer", "darstellung": "kasten", "ueberKopf": true,
+      "presets": [ { "id": "120x50", "name": "120 × 50", "breite": 120, "tiefe": 50 } ] },
+    "hochschrank": { "name": "Hochschrank", "kategorie": "kueche_stauraum", "darstellung": "schrank", "wandabstand": true,
+      "presets": [ { "id": "55x35", "name": "55 × 35", "breite": 55, "tiefe": 35 } ] },
+    "wandregal": { "name": "Wandregal", "kategorie": "kueche_stauraum", "darstellung": "regal", "laengeFrei": true,
+      "presets": [ { "id": "t15", "name": "Tiefe 15", "breite": 120, "tiefe": 15 } ] },
+    "regal-oben": { "name": "Regal über Vorwand", "kategorie": "kueche_stauraum", "darstellung": "regal", "laengeFrei": true, "ueberKopf": true,
+      "presets": [ { "id": "t18", "name": "Tiefe 18", "breite": 97, "tiefe": 18 } ] },
+    "kuebelgruppe": { "name": "Kübelgruppe", "kategorie": "pflanzen", "darstellung": "pflanzen",
+      "presets": [ { "id": "178x103", "name": "178 × 103", "breite": 178, "tiefe": 103 } ] },
+    "pflanzkasten": { "name": "Pflanzkästen am Geländer", "kategorie": "pflanzen", "darstellung": "pflanzen", "laengeFrei": true,
+      "presets": [ { "id": "t15", "name": "Tiefe 15", "breite": 340, "tiefe": 15 } ] },
+    "balkontisch": { "name": "Balkontisch", "kategorie": "tische", "darstellung": "tisch", "tisch": true,
+      "presets": [ { "id": "100x60", "name": "100 × 60", "breite": 100, "tiefe": 60 } ] },
+    "klappstuhl": { "name": "Klappstuhl", "kategorie": "sitzen_liegen", "darstellung": "stuhl", "unterschiebbar": true,
+      "presets": [ { "id": "45x45", "name": "45 × 45", "breite": 45, "tiefe": 45 } ] },
+    "truhenbank": { "name": "Truhenbank", "kategorie": "sitzen_liegen", "darstellung": "bank",
+      "presets": [ { "id": "120x45", "name": "120 × 45", "breite": 120, "tiefe": 45 } ] },
+    "waeschestaender": { "name": "Wäscheständer-Zone", "kategorie": "geraete_sanitaer", "darstellung": "zone",
+      "presets": [ { "id": "85x165", "name": "85 × 165", "breite": 85, "tiefe": 165 } ] },
+    "zone-laufweg": { "name": "Laufweg", "kategorie": "zonen", "darstellung": "zone", "flach": true, "zone": "laufweg",
+      "presets": [ { "id": "frei", "name": "frei", "breite": 100, "tiefe": 90 } ] },
+    "zone-freiraum": { "name": "Freiraum", "kategorie": "zonen", "darstellung": "zone", "flach": true, "zone": "freiraum",
+      "presets": [ { "id": "frei", "name": "frei", "breite": 90, "tiefe": 100 } ] },
+    "zone-bereich": { "name": "Bereich", "kategorie": "kinder", "darstellung": "zone", "flach": true, "zone": "bereich",
+      "presets": [ { "id": "frei", "name": "frei", "breite": 200, "tiefe": 180 } ] }
+  }
+}

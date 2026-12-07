@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wohnung Tür 18 · Einrichtungsplan</title>
+<meta name="claude:search" content="Interaktiver Grundriss einer Wiener Neubauwohnung im Maßstab, mit Möbeln zum Verschieben, Drehen und Umschalten von Varianten. Man probiert Sofa-, Tisch- und Kinderzimmer-Anordnungen aus, sieht Kollisionen, Türschwenkbereiche und Abstände sofort farbig markiert und exportiert das Ergebnis. Ruhige Architekturzeichnung in Grau mit farbigen Möbelkategorien, ähnlich einem Raumplaner.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand">
+    <h1>Wohnung Tür 18</h1>
+    <p>Simone-Veil-Gasse 9 · B3, 3. Stock · Einrichtungsplan</p>
+  </div>
+  <nav class="tools" aria-label="Werkzeuge">
+    <div class="grp">
+      <button id="b-undo" title="Rückgängig (Strg+Z)" aria-label="Rückgängig">↶</button>
+      <button id="b-redo" title="Wiederholen (Strg+Y)" aria-label="Wiederholen">↷</button>
+    </div>
+    <div class="grp">
+      <button id="b-zout" title="Verkleinern (−)" aria-label="Verkleinern">−</button>
+      <button id="b-zin" title="Vergrößern (+)" aria-label="Vergrößern">+</button>
+      <button id="b-fit" title="Ganzen Plan zeigen (0)">Einpassen</button>
+    </div>
+    <div class="grp">
+      <button id="b-measure" title="Maßband (M): zwei Punkte anklicken" aria-pressed="false">Maßband</button>
+    </div>
+    <div class="grp">
+      <button id="b-export" title="Layout, SVG oder PNG exportieren">Export</button>
+      <button id="b-import" title="Layout-JSON laden">Import</button>
+      <button id="b-print" title="Drucken A3 quer">Drucken</button>
+    </div>
+    <div class="grp">
+      <button id="b-reset" class="warnbtn" title="Auf das Default-Layout zurücksetzen">Zurücksetzen</button>
+    </div>
+    <input type="file" id="f-import" accept=".json,application/json" hidden>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="stage" aria-label="Grundriss">
+    <svg id="plan" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Grundriss Wohnung Tür 18"></svg>
+    <div class="hud">
+      <span id="hud-pos">x – · y –</span>
+      <span id="hud-meas" hidden></span>
+      <span id="hud-scale"></span>
+    </div>
+    <div id="loading" class="loading">Plan wird geladen …</div>
+  </section>
+
+  <aside class="side">
+    <section class="card" id="sec-sel">
+      <h2>Auswahl</h2>
+      <div id="sel-empty" class="muted">Ein Möbel anklicken, um es zu bearbeiten. Ziehen verschiebt im 5-cm-Raster (Shift: 1 cm), <kbd>R</kbd> dreht um 90°, <kbd>Entf</kbd> löscht, <kbd>D</kbd> dupliziert.</div>
+      <form id="sel-form" hidden autocomplete="off">
+        <div class="row"><label for="s-name">Name</label><input id="s-name" type="text"></div>
+        <div class="row"><span class="lab">Typ</span><span id="s-type" class="val"></span></div>
+        <div class="row"><label for="s-preset">Größe</label><select id="s-preset"></select></div>
+        <div class="grid2">
+          <div class="row"><label for="s-w">Breite</label><input id="s-w" inputmode="decimal"></div>
+          <div class="row"><label for="s-d">Tiefe</label><input id="s-d" inputmode="decimal"></div>
+          <div class="row"><label for="s-x">Mitte x</label><input id="s-x" inputmode="decimal"></div>
+          <div class="row"><label for="s-y">Mitte y</label><input id="s-y" inputmode="decimal"></div>
+          <div class="row"><label for="s-rot">Drehung °</label><input id="s-rot" inputmode="decimal"></div>
+          <div class="row"><span class="lab">Ausdehnung</span><span id="s-bb" class="val small"></span></div>
+        </div>
+        <p id="s-note" class="note" hidden></p>
+        <ul id="s-issues" class="issues"></ul>
+        <div class="btns">
+          <button type="button" id="s-rl" title="Gegen den Uhrzeigersinn">↺ 90°</button>
+          <button type="button" id="s-rr" title="Im Uhrzeigersinn (R)">↻ 90°</button>
+          <button type="button" id="s-dup">Duplizieren</button>
+          <button type="button" id="s-del" class="warnbtn">Löschen</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Varianten</h2>
+      <div id="variants"></div>
+    </section>
+
+    <section class="card">
+      <h2>Prüfungen <span id="chk-sum" class="pill"></span></h2>
+      <ul id="checks" class="checks"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Ansicht</h2>
+      <div id="layers" class="layers"></div>
+      <div class="rooms" id="rooms"></div>
+    </section>
+
+    <section class="card">
+      <h2>Möbel hinzufügen</h2>
+      <div class="row"><label for="a-type">Typ</label><select id="a-type"></select></div>
+      <div class="row"><label for="a-preset">Größe</label><select id="a-preset"></select></div>
+      <div class="btns"><button type="button" id="a-add" class="primary">In die Bildmitte setzen</button></div>
+    </section>
+
+    <section class="card">
+      <h2>Annahmen und Prüfbericht</h2>
+      <ul class="assume">
+        <li>Maße von Sofa, Sesseln, Sofatisch und Esstisch sind noch nicht bekannt: Presets, mit * markiert.</li>
+        <li>Kinderbetten 90 × 200 oder 70 × 160 offen.</li>
+        <li>Abgelesene Lagen von Türen, Fenstern und Haustechnik ±5 cm. Nach der Übergabe nachmessen und nur die JSON-Dateien anpassen.</li>
+        <li>Balkontiefe auf 176 cm gesetzt, damit die Planfläche 10,98 m² stimmt.</li>
+        <li>Südwand als Wohnungstrennwand ca. 25 cm angenommen.</li>
+        <li>Abgehängte Decken und Wandaufbau offen, nicht dargestellt.</li>
+        <li>Einlagerungsraum im Keller 2,46 m², nicht dargestellt.</li>
+      </ul>
+      <details id="report"><summary id="report-sum">Abnahmetests</summary><ul id="report-list" class="report"></ul></details>
+    </section>
+  </aside>
+</main>
+
+<dialog id="dlg">
+  <form method="dialog" class="dlg">
+    <h3 id="dlg-title"></h3>
+    <div id="dlg-body"></div>
+    <div class="btns" id="dlg-btns"></div>
+  </form>
+</dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

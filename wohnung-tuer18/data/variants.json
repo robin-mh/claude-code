@@ -1,0 +1,73 @@
+{
+  "hinweis": "Jede Gruppe hat Optionen; die erste ist der Standard (= layout-default.json). aenderungen: ausblenden {id}, hinzufuegen {moebel}, aendern {id, werte}. Werte wie in layout-default.json (rect, x, y, breite, tiefe, drehung, typ, preset, name).",
+  "gruppen": [
+    { "id": "kueche", "name": "Küche",
+      "optionen": [
+        { "id": "I", "name": "Küche I", "beschreibung": "Nur die Küchenzeile, 380 cm.", "aenderungen": [] },
+        { "id": "L", "name": "Küche L", "beschreibung": "Zusätzlich Schenkel an der Nordwand bis x 905. Durchgang nördlich vom Werktisch muss mindestens 100 cm bleiben.",
+          "aenderungen": [
+            { "aktion": "hinzufuegen", "moebel": { "id": "kueche-l", "typ": "kuechenblock", "preset": "l-schenkel", "name": "Küche L-Schenkel", "rect": [712, 0, 905, 60], "drehung": 180 } }
+          ] }
+      ] },
+    { "id": "tisch", "name": "Tisch",
+      "optionen": [
+        { "id": "werktisch", "name": "Werktisch, Esshöhe", "beschreibung": "220 × 90, 76 hoch. Bank für die Kinder auf der Ostseite, Stühle auf der Westseite.", "aenderungen": [] },
+        { "id": "werkbank", "name": "Werkbank mit Hockern", "beschreibung": "220 × 80, 90 hoch, 5 Hocker Ø 38 auf der Ostseite. Gleiche Position.",
+          "aenderungen": [
+            { "aktion": "aendern", "id": "werktisch", "werte": { "typ": "werkbank", "preset": "220x80", "rect": [826.5, 160, 906.5, 380], "drehung": 90 } },
+            { "aktion": "ausblenden", "id": "stuhl-1" },
+            { "aktion": "ausblenden", "id": "stuhl-2" },
+            { "aktion": "ausblenden", "id": "stuhl-3" },
+            { "aktion": "ausblenden", "id": "bank-kinder" },
+            { "aktion": "hinzufuegen", "moebel": { "id": "hocker-1", "typ": "hocker", "preset": "38", "x": 926, "y": 180, "breite": 38, "tiefe": 38, "drehung": 270 } },
+            { "aktion": "hinzufuegen", "moebel": { "id": "hocker-2", "typ": "hocker", "preset": "38", "x": 926, "y": 225, "breite": 38, "tiefe": 38, "drehung": 270 } },
+            { "aktion": "hinzufuegen", "moebel": { "id": "hocker-3", "typ": "hocker", "preset": "38", "x": 926, "y": 270, "breite": 38, "tiefe": 38, "drehung": 270 } },
+            { "aktion": "hinzufuegen", "moebel": { "id": "hocker-4", "typ": "hocker", "preset": "38", "x": 926, "y": 315, "breite": 38, "tiefe": 38, "drehung": 270 } },
+            { "aktion": "hinzufuegen", "moebel": { "id": "hocker-5", "typ": "hocker", "preset": "38", "x": 926, "y": 360, "breite": 38, "tiefe": 38, "drehung": 270 } }
+          ] }
+      ] },
+    { "id": "sitzgruppe", "name": "Sitzgruppe",
+      "optionen": [
+        { "id": "A", "name": "A · Blick zur Glasfront", "beschreibung": "Sofa mit dem Rücken zum Werktisch, Blick nach Osten. 2 Sessel gegenüber am Ostfenster.", "aenderungen": [] },
+        { "id": "B", "name": "B · Sofa Richtung Süden", "beschreibung": "Sofa mit dem Rücken nach Süden, Blick nach Norden zum Balkon, Sessel seitlich. Direkt an der Südwand ist kein Platz, ohne Laufweg oder Kinderbereich zu blockieren. Darum steht das Sofa als Raumteiler vor dem Kinderbereich.",
+          "aenderungen": [
+            { "aktion": "aendern", "id": "sofa", "werte": { "rect": [960, 235, 1180, 330], "drehung": 0 } },
+            { "aktion": "aendern", "id": "sessel-1", "werte": { "rect": [1190, 140, 1275, 220], "drehung": 270 } },
+            { "aktion": "aendern", "id": "sessel-2", "werte": { "rect": [955, 140, 1040, 220], "drehung": 90 } },
+            { "aktion": "aendern", "id": "sofatisch", "werte": { "rect": [1045, 150, 1145, 210], "drehung": 0 } },
+            { "aktion": "aendern", "id": "teppich", "werte": { "rect": [935, 100, 1235, 300], "drehung": 90 } }
+          ] },
+        { "id": "C", "name": "C · Ecksofa", "beschreibung": "Ecksofa statt Sofa, Rücken zum Werktisch, Schenkel nach Osten. Ein Sessel, runder Sofatisch.",
+          "aenderungen": [
+            { "aktion": "aendern", "id": "sofa", "werte": { "preset": "eck", "rect": [962.5, 100, 1132.5, 350], "drehung": 90 } },
+            { "aktion": "ausblenden", "id": "sessel-2" },
+            { "aktion": "aendern", "id": "sofatisch", "werte": { "preset": "rund", "rect": [1070, 130, 1150, 210], "drehung": 0 } }
+          ] },
+        { "id": "D", "name": "D · Ein Sessel", "beschreibung": "Wie A, aber nur ein großer Sessel.",
+          "aenderungen": [
+            { "aktion": "ausblenden", "id": "sessel-2" },
+            { "aktion": "aendern", "id": "sessel-1", "werte": { "preset": "gross", "rect": [1167.5, 165, 1262.5, 255], "drehung": 270 } }
+          ] }
+      ] },
+    { "id": "kinderzimmer", "name": "Kinderzimmer",
+      "optionen": [
+        { "id": "phase1", "name": "Phase 1", "beschreibung": "Zwei Einzelbetten, Kleiderschrank an der Ostwand.", "aenderungen": [] },
+        { "id": "phase2", "name": "Phase 2", "beschreibung": "Etagenbett an der Westwand, Schreibtischplatte 200 × 60 unter dem Fenster, Bett 1 entfällt.",
+          "aenderungen": [
+            { "aktion": "ausblenden", "id": "bett-kind-1" },
+            { "aktion": "aendern", "id": "bett-kind-2", "werte": { "typ": "etagenbett", "preset": "100x210", "name": "Etagenbett", "rect": [367, 173.5, 467, 383.5], "drehung": 0 } },
+            { "aktion": "hinzufuegen", "moebel": { "id": "schreibtisch-kinder", "typ": "schreibtisch", "preset": "200x60", "name": "Schreibtischplatte", "rect": [375, 0, 575, 60], "drehung": 180 } }
+          ] }
+      ] },
+    { "id": "zimmer3", "name": "Zimmer 3",
+      "optionen": [
+        { "id": "zu", "name": "Daybed zu", "beschreibung": "Daybed 95 × 205 an der Nordwand.", "aenderungen": [] },
+        { "id": "aus", "name": "Daybed ausgezogen", "beschreibung": "Daybed 175 × 205 für Gäste, Bürostühle zur Seite.",
+          "aenderungen": [
+            { "aktion": "aendern", "id": "daybed", "werte": { "preset": "aus", "rect": [880, 524.5, 1085, 699.5], "drehung": 180 } },
+            { "aktion": "aendern", "id": "buerostuhl-1", "werte": { "x": 848, "y": 685 } },
+            { "aktion": "aendern", "id": "buerostuhl-2", "werte": { "x": 1095, "y": 760 } }
+          ] }
+      ] }
+  ]
+}

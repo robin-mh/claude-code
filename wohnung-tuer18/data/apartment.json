@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "titel": "Wohnung Tür 18",
+    "adresse": "An der Schanze, Simone-Veil-Gasse 9, 1210 Wien",
+    "lage": "Bauteil B3, 3. Stock",
+    "quelle": "Verkaufs- und Elektroplan Neue Heimat, Stand 28.11.2025, M 1:50",
+    "einheit": "cm",
+    "koordinaten": "Ursprung = Innenecke Nordwest Zimmer 1; x nach Osten, y nach Süden; Innenmaße Rohbau",
+    "raumhoehe": 250,
+    "ansicht": [-210, -400, 1730, 1385]
+  },
+
+  "fassadeOst": {
+    "von": [1318.5, 0],
+    "bis": [1196, 799],
+    "hinweis": "schräge Ostfassade, innere Wandflucht"
+  },
+  "aussenwandDicke": 50,
+  "aussenwandInnen": [
+    { "name": "Nordfassade", "von": [0, 0], "bis": [1318.5, 0] },
+    { "name": "Westfassade", "von": [0, 0], "bis": [0, 752.5] },
+    { "name": "Ostfassade", "von": [1318.5, 0], "bis": [1196, 799] }
+  ],
+
+  "raeume": [
+    { "id": "z1", "name": "Zimmer 1", "nutzung": "Schlafen", "flaechePlan": 13.69, "quelle": "Plan",
+      "kontur": [[0, 0], [357, 0], [357, 383.5], [0, 383.5]], "label": [150, 345] },
+    { "id": "z2", "name": "Zimmer 2", "nutzung": "Kinder", "flaechePlan": 10.20, "quelle": "Plan, Schacht abgelesen",
+      "kontur": [[367, 0], [642, 0], [642, 324], [583, 324], [583, 383.5], [367, 383.5]], "label": [515, 215] },
+    { "id": "wk", "name": "Wohnküche", "nutzung": "Kochen, Essen, Wohnen", "flaechePlan": 31.53, "quelle": "Plan + abgelesen",
+      "hinweis": "Westkante 652 (aus Nord-Kontrollsumme), nicht 651,5",
+      "kontur": [[652, 0], [1318.5, 0], [1239.4, 516], [712, 516], [712, 393.5], [652, 393.5]], "label": [955, 452] },
+    { "id": "gang", "name": "Gang", "nutzung": "", "flaechePlan": 6.36, "quelle": "Plan",
+      "kontur": [[190.5, 393.5], [712, 393.5], [712, 516], [190.5, 516]], "label": [425, 452] },
+    { "id": "vorraum", "name": "Vorraum", "nutzung": "Eingang", "flaechePlan": 4.13, "quelle": "Plan + abgelesen",
+      "kontur": [[190.5, 516], [363, 516], [363, 752.5], [190.5, 752.5]], "label": [292, 635] },
+    { "id": "schrankraum", "name": "Schrankraum", "nutzung": "", "flaechePlan": 3.76, "quelle": "Plan",
+      "hinweis": "inkl. Vorhangöffnung 120,5 × 10 (so ergibt sich die Planfläche)",
+      "kontur": [[0, 393.5], [60, 393.5], [60, 383.5], [180.5, 383.5], [180.5, 595], [0, 595]], "label": [100, 520] },
+    { "id": "abstellraum", "name": "Abstellraum", "nutzung": "keine Steckdose", "flaechePlan": 2.66, "quelle": "Plan",
+      "kontur": [[0, 605], [180.5, 605], [180.5, 752.5], [0, 752.5]], "label": [100, 688] },
+    { "id": "wc", "name": "WC", "nutzung": "", "flaechePlan": 2.21, "quelle": "Plan + abgelesen",
+      "kontur": [[375.5, 524.5], [478, 524.5], [478, 740.5], [375.5, 740.5]], "label": [420, 600] },
+    { "id": "bad", "name": "Bad", "nutzung": "Wanne, Waschen", "flaechePlan": 7.14, "quelle": "Plan + abgelesen",
+      "kontur": [[488, 524.5], [762, 524.5], [762, 788], [488, 788]], "label": [618, 625] },
+    { "id": "z3", "name": "Zimmer 3", "nutzung": "Arbeiten, Gäste", "flaechePlan": 12.15, "quelle": "Plan + abgelesen",
+      "kontur": [[774.5, 524.5], [1238.1, 524.5], [1196, 799], [774.5, 799]], "label": [1010, 668] },
+    { "id": "balkon", "name": "Balkon", "nutzung": "Betonplatten", "flaechePlan": 10.98, "quelle": "Plan 624,5 breit, Lage abgelesen",
+      "hinweis": "Tiefe auf 176 angepasst, damit die Planfläche 10,98 m² stimmt (Plan nannte 187)",
+      "aussen": true,
+      "kontur": [[572, -227], [1196.5, -227], [1196.5, -51], [572, -51]], "label": [985, -130] }
+  ],
+  "keller": { "name": "Einlagerungsraum (Keller)", "flaechePlan": 2.46, "hinweis": "nicht dargestellt" },
+
+  "waende": [
+    { "id": "trenn-sued-1", "art": "trennwand", "kontur": [[-50, 752.5], [488, 752.5], [488, 777.5], [-50, 777.5]] },
+    { "id": "trenn-sued-2", "art": "trennwand", "kontur": [[478, 788], [774.5, 788], [774.5, 813], [478, 813]] },
+    { "id": "trenn-sued-3", "art": "trennwand", "kontur": [[762, 799], [1200, 799], [1200, 824], [762, 824]] },
+
+    { "id": "z1-z2", "art": "innen", "kontur": [[357, 0], [367, 0], [367, 383.5], [357, 383.5]] },
+    { "id": "z2-wk", "art": "innen", "kontur": [[642, 0], [652, 0], [652, 393.5], [642, 393.5]] },
+    { "id": "nord-gang", "art": "innen", "kontur": [[0, 383.5], [652, 383.5], [652, 393.5], [0, 393.5]] },
+    { "id": "schrank-gang", "art": "innen", "kontur": [[180.5, 383.5], [190.5, 383.5], [190.5, 752.5], [180.5, 752.5]] },
+    { "id": "schrank-abstell", "art": "innen", "kontur": [[0, 595], [180.5, 595], [180.5, 605], [0, 605]] },
+    { "id": "vorraum-wc", "art": "innen", "dicke": 12.5, "kontur": [[363, 516], [375.5, 516], [375.5, 752.5], [363, 752.5]] },
+    { "id": "sued-gang", "art": "innen", "kontur": [[363, 516], [1245, 516], [1245, 524.5], [363, 524.5]] },
+    { "id": "wc-sued", "art": "innen", "dicke": 12, "kontur": [[375.5, 740.5], [478, 740.5], [478, 752.5], [375.5, 752.5]] },
+    { "id": "wc-bad", "art": "innen", "kontur": [[478, 524.5], [488, 524.5], [488, 788], [478, 788]] },
+    { "id": "bad-z3", "art": "innen", "dicke": 12.5, "kontur": [[762, 524.5], [774.5, 524.5], [774.5, 799], [762, 799]] },
+
+    { "id": "aussen", "art": "aussen",
+      "kontur": [[-50, 777.5], [-50, -51], [1376.9, -51], [1242.75, 824], [1192.17, 824], [1318.5, 0], [0, 0], [0, 777.5]] }
+  ],
+
+  "tueren": [
+    { "id": "t-eingang", "name": "Eingang", "lage": "horizontal", "wand": [752.5, 777.5], "von": 250, "bis": 340,
+      "band": "ost", "oeffnetNach": "nord", "raum": "vorraum", "hoehe": 200, "quelle": "Plan 90/200, Lage abgelesen" },
+    { "id": "t-abstell", "name": "Abstellraum", "lage": "vertikal", "wand": [180.5, 190.5], "von": 650, "bis": 730,
+      "band": "sued", "oeffnetNach": "ost", "raum": "vorraum", "hoehe": 200, "quelle": "abgelesen" },
+    { "id": "t-wc", "name": "WC", "lage": "vertikal", "wand": [363, 375.5], "von": 540, "bis": 620,
+      "band": "nord", "oeffnetNach": "west", "raum": "vorraum", "hoehe": 200, "quelle": "abgelesen" },
+    { "id": "t-z1", "name": "Zimmer 1", "lage": "horizontal", "wand": [383.5, 393.5], "von": 262, "bis": 342,
+      "band": "ost", "oeffnetNach": "nord", "raum": "z1", "hoehe": 200, "quelle": "abgelesen" },
+    { "id": "t-z2", "name": "Zimmer 2", "lage": "horizontal", "wand": [383.5, 393.5], "von": 487, "bis": 567,
+      "band": "ost", "oeffnetNach": "nord", "raum": "z2", "hoehe": 200, "quelle": "abgelesen" },
+    { "id": "t-bad", "name": "Bad", "lage": "horizontal", "wand": [516, 524.5], "von": 505, "bis": 585,
+      "band": "west", "oeffnetNach": "nord", "raum": "gang", "hoehe": 200, "quelle": "abgelesen",
+      "restbreitePruefen": true, "hinweis": "schlägt nach außen in den Gang" },
+    { "id": "t-z3", "name": "Zimmer 3", "lage": "horizontal", "wand": [516, 524.5], "von": 790, "bis": 875,
+      "band": "west", "oeffnetNach": "sued", "raum": "z3", "hoehe": 200, "quelle": "abgelesen (Plan: Breite 80)" },
+    { "id": "t-balkon", "name": "Balkontür", "lage": "horizontal", "wand": [-51, 0], "von": 1000, "bis": 1088,
+      "band": "ost", "oeffnetNach": "sued", "raum": "wk", "hoehe": 245.5, "quelle": "abgelesen" },
+    { "id": "t-schrank", "name": "Schrankraum", "art": "vorhang", "lage": "horizontal", "wand": [383.5, 393.5], "von": 60, "bis": 180.5,
+      "raum": "schrankraum", "quelle": "abgelesen", "hinweis": "keine Tür, Vorhang" }
+  ],
+
+  "fenster": [
+    { "id": "f-z1", "raum": "z1", "wand": "nord", "von": 10, "bis": 197, "breitePlan": 186.5, "hoehe": 133.5, "fph": 89.5 },
+    { "id": "f-z2", "raum": "z2", "wand": "nord", "von": 382, "bis": 519, "breitePlan": 136.5, "hoehe": 133.5, "fph": 89.5 },
+    { "id": "f-wk-fix", "raum": "wk", "wand": "nord", "von": 905, "bis": 1000, "bodentief": true, "hinweis": "Fixverglasung, zusammen mit Balkontür 186,5 × 245,5" },
+    { "id": "f-wk-ost", "raum": "wk", "wand": "ost", "von": 18, "bis": 157, "breitePlan": 136.5, "hoehe": 132, "fph": 89.5, "hinweis": "Lage als y-Bereich an der Fassadenlinie" },
+    { "id": "f-z3-ost", "raum": "z3", "wand": "ost", "von": 642, "bis": 795, "breitePlan": 136.5, "hoehe": 132, "fph": 89.5, "hinweis": "Lage als y-Bereich an der Fassadenlinie" }
+  ],
+  "fensterInfo": "Fenster öffnen nach innen. Innenjalousien Nord, Außenjalousien Ost.",
+
+  "haustechnik": [
+    { "id": "verteiler", "typ": "verteiler", "name": "Strom- und Medienverteiler", "rect": [363, 666, 371, 745], "quelle": "abgelesen",
+      "sperrzone": { "rect": [303, 666, 363, 745], "stufe": "fehler", "text": "vor dem Verteiler frei halten" } },
+    { "id": "hk-wk", "typ": "heizkoerper", "name": "Heizkörper Wohnküche", "rect": [1126, 0, 1288, 15], "hindernis": true, "quelle": "abgelesen",
+      "sperrzone": { "rect": [1126, 15, 1288, 45], "stufe": "fehler", "text": "30 cm Abstand zum Heizkörper" } },
+    { "id": "hk-bad", "typ": "heizkoerper", "name": "Handtuchheizkörper Bad", "rect": [619, 524.5, 692, 534.5], "hindernis": true, "quelle": "abgelesen" },
+    { "id": "schacht", "typ": "schacht", "name": "Installationsschacht", "rect": [583, 324, 642, 383.5], "quelle": "abgelesen" },
+    { "id": "wl-z1", "typ": "wl", "name": "Wandluftdurchlass Zimmer 1", "punkt": [330, 0], "quelle": "abgelesen",
+      "sperrzone": { "rect": [315, 0, 345, 25], "stufe": "warnung", "text": "Wandluftdurchlass nicht zustellen (kalte Zuluft)" } },
+    { "id": "wl-z2", "typ": "wl", "name": "Wandluftdurchlass Zimmer 2", "punkt": [545, 0], "quelle": "abgelesen",
+      "sperrzone": { "rect": [530, 0, 560, 25], "stufe": "warnung", "text": "Wandluftdurchlass nicht zustellen (kalte Zuluft)" } },
+    { "id": "wl-wk", "typ": "wl", "name": "Wandluftdurchlass Wohnküche", "punkt": [900, 0], "quelle": "abgelesen",
+      "sperrzone": { "rect": [885, 0, 915, 25], "stufe": "warnung", "text": "Wandluftdurchlass nicht zustellen (kalte Zuluft)" } },
+    { "id": "wl-z3", "typ": "wl", "name": "Wandluftdurchlass Zimmer 3", "punkt": [1224.2, 615], "quelle": "abgelesen",
+      "sperrzone": { "kontur": [[1226.5, 600.2], [1221.9, 629.8], [1197.2, 626.0], [1201.8, 596.4]], "stufe": "warnung", "text": "Wandluftdurchlass nicht zustellen (kalte Zuluft)" } },
+    { "id": "kemper", "typ": "wasser", "name": "Außenwasserhahn (Kemperventil)", "punkt": [681, -51], "quelle": "abgelesen" },
+    { "id": "balkon-strom", "typ": "steckdose", "name": "Steckdose Feuchtraum + Wandleuchte", "punkt": [1119, -51], "quelle": "abgelesen" },
+    { "id": "bodenablauf", "typ": "ablauf", "name": "Bodenablauf", "punkt": [881, -63], "quelle": "abgelesen",
+      "sperrzone": { "rect": [871, -73, 891, -53], "stufe": "fehler", "text": "Bodenablauf frei halten" } },
+    { "id": "wm-strom", "typ": "steckdose", "name": "Steckdosen Waschmaschine und Trockner", "punkt": [496, 780], "quelle": "Elektroplan" },
+    { "id": "herd", "typ": "herd", "name": "Herdanschluss 400 V", "punkt": [652, 190], "quelle": "Elektroplan, Lage ungefähr" }
+  ],
+  "hinweise": [
+    "Abstellraum ohne Steckdose: Akku-Sauger lädt woanders.",
+    "Heizung über Heizkörper. In die Decken darf gebohrt werden.",
+    "Abgelesene Lagen (Türen, Fenster, Haustechnik) ±5 cm. Nach der Übergabe nachmessen und nur die JSON-Dateien anpassen."
+  ],
+
+  "ausstattung": [
+    { "id": "wm", "typ": "waschmaschine", "name": "Waschmaschine (Anschluss)", "rect": [488, 713, 563, 788] },
+    { "id": "zwischenwand", "typ": "wand", "name": "Raumhohe Wand zwischen WM und Wanne", "rect": [563, 713, 572, 788] },
+    { "id": "wanne", "typ": "wanne", "name": "Badewanne mit Duschfunktion", "rect": [572, 713, 762, 788] },
+    { "id": "waschtisch", "typ": "waschtisch", "name": "Waschtisch", "rect": [707, 569, 762, 634] },
+    { "id": "vorwand-wc", "typ": "vorwand", "name": "WC-Vorwand", "rect": [375.5, 720, 478, 740.5] },
+    { "id": "wc-schuessel", "typ": "wc", "name": "WC (kein Handwaschbecken)", "rect": [408.75, 665, 444.75, 720] },
+    { "id": "pflanztrog", "typ": "pflanztrog", "name": "Pflanztrog (fix)", "rect": [574, -225, 757, -161],
+      "hinweis": "Plan (574,−236)–(757,−172), um 11 cm verschoben wegen angepasster Balkontiefe" }
+  ],
+
+  "massketten_hinweis": "teile: Länge laut Plan; raum: Raum, dessen Breite an dieser Linie gemessen wird",
+  "massketten": [
+    { "id": "nord", "name": "Nordseite", "achse": "x", "linie": 0.5, "zeichnenBei": -270, "summePlan": 1318.5,
+      "start": 0, "teile": [ { "laenge": 357, "raum": "z1" }, { "laenge": 10 }, { "laenge": 275, "raum": "z2" }, { "laenge": 10 }, { "laenge": 666.5, "raum": "wk" } ] },
+    { "id": "sued", "name": "Südseite", "achse": "x", "linie": 700, "zeichnenBei": 880, "summePlan": 1196,
+      "start": 0, "teile": [ { "laenge": 180.5, "raum": "abstellraum" }, { "laenge": 10 }, { "laenge": 172.5, "raum": "vorraum" }, { "laenge": 12.5 },
+        { "laenge": 102.5, "raum": "wc" }, { "laenge": 10 }, { "laenge": 274, "raum": "bad" }, { "laenge": 12.5 }, { "laenge": 421.5, "raum": "z3", "linie": 798.5 } ] },
+    { "id": "west", "name": "Westseite", "achse": "y", "linie": 20, "zeichnenBei": -120, "summePlan": 752.5,
+      "start": 0, "teile": [ { "laenge": 383.5, "raum": "z1" }, { "laenge": 10 }, { "laenge": 201.5, "raum": "schrankraum", "linie": 5 }, { "laenge": 10 }, { "laenge": 147.5, "raum": "abstellraum" } ] },
+    { "id": "gang", "name": "Querschnitt Gang", "achse": "x", "linie": 515.5, "zeichnen": false, "summePlan": 712,
+      "start": 0, "teile": [ { "laenge": 180.5, "raum": "schrankraum", "linie": 500 }, { "laenge": 10 }, { "laenge": 521.5, "raum": "gang" } ],
+      "weiter": { "laenge": 527.5, "raum": "wk", "toleranz": 1, "hinweis": "ab 712 Wohnküche bis zur Ostfassade" } }
+  ]
+}
