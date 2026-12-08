@@ -1,6 +1,6 @@
 # Wohnung Tür 18: interaktiver Einrichtungsplan
 
-Grundriss der Wohnung Tür 18 (An der Schanze, Simone-Veil-Gasse 9, 1210 Wien, B3, 3. Stock) im Maßstab. Man kann Möbel verschieben, drehen, die Größe wechseln und Varianten umschalten. Kollisionen und Abstände werden laufend geprüft.
+Einrichtungsplan: Grundriss der Wohnung Tür 18 im Maßstab. Man kann Möbel verschieben, drehen, die Größe wechseln und Varianten umschalten. Kollisionen und Abstände werden laufend geprüft.
 
 Reines HTML, CSS und JavaScript (ES-Module) mit SVG-Zeichnung. Es gibt keinen Build-Schritt und keine Abhängigkeiten.
 

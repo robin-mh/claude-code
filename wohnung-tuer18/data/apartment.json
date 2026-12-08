@@ -1,9 +1,8 @@
 {
   "meta": {
     "titel": "Wohnung Tür 18",
-    "adresse": "An der Schanze, Simone-Veil-Gasse 9, 1210 Wien",
-    "lage": "Bauteil B3, 3. Stock",
-    "quelle": "Verkaufs- und Elektroplan Neue Heimat, Stand 28.11.2025, M 1:50",
+    "untertitel": "Einrichtungsplan",
+    "quelle": "Verkaufs- und Elektroplan, Stand 28.11.2025, M 1:50",
     "einheit": "cm",
     "koordinaten": "Ursprung = Innenecke Nordwest Zimmer 1; x nach Osten, y nach Süden; Innenmaße Rohbau",
     "raumhoehe": 250,

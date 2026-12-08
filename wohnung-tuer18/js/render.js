@@ -211,7 +211,7 @@ export function renderStatic(svg, ctx) {
   // Titel, Nordpfeil, Maßstabsbalken, Legende (feste Größe in cm)
   const [vx, vy] = apt.meta.ansicht;
   annot += `<text class="tf" x="${vx + 10}" y="${vy + 32}" style="font-size:30px;font-weight:650">${esc(apt.meta.titel)}</text>`;
-  annot += `<text class="tf" x="${vx + 10}" y="${vy + 56}" style="font-size:17px;fill:#4b5560">${esc(apt.meta.adresse)} · ${esc(apt.meta.lage)} · Raumhöhe ${apt.meta.raumhoehe} cm</text>`;
+  annot += `<text class="tf" x="${vx + 10}" y="${vy + 56}" style="font-size:17px;fill:#4b5560">${esc(apt.meta.untertitel)} · Raumhöhe ${apt.meta.raumhoehe} cm</text>`;
   annot += `<g transform="translate(-140 -175)"><circle r="34" fill="#fff" stroke="#2d3136" stroke-width="1.4"/><path d="M0 -30L11 18L0 9L-11 18Z" fill="#2d3136"/><text class="tf" y="-40" text-anchor="middle" style="font-size:22px;font-weight:700">N</text></g>`;
   let sb = '';
   for (let i = 0; i < 4; i++) sb += `<rect x="${i * 50}" y="0" width="50" height="10" fill="${i % 2 ? '#fff' : '#2d3136'}" stroke="#2d3136" stroke-width="1"/>`;
